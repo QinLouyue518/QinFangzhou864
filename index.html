@@ -1,0 +1,85 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>字节织锦处-欢迎</title>
+<!-- 链接刚才写的CSS文件 -->
+<link href="css/style.css" rel="stylesheet" type="text/css">
+<style type="text/css">
+body {
+	background-color: #7D7D7D;
+}
+a:link {
+	color: #FFFFFF;
+}
+</style>
+</head>
+
+<body>
+
+    <!-- 1. 顶部导航 -->
+    <header>
+        <nav>
+            <!-- 注意路径：当前是首页，去子页面要进 web 文件夹 -->
+            <a href="index.html">字节织锦处</a>
+            <a href="web/about.html">关于我</a>
+            <a href="web/hobby.html">我的爱好</a>
+            <a href="web/photos.html">校园风光</a>
+            <a href="web/con.html">联系方式</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <!-- 2. 顶部大图 Banner -->
+        <div class="hero">
+            <img src="image/banner.jpg" alt="主页大图">
+        </div>
+
+        <!-- 3. 主要内容区 -->
+        <div class="content">
+            <h1>Welcome to My World</h1>
+            <p>这里是秦楼月的个人空间。</p>
+            <p style="color:#666; font-size:14px;">淮南皓月冷千山，冥冥归去无人管。</p>
+
+            <!-- 4. 快速入口卡片 (链接到4个子页面) -->
+            <div class="grid-box">
+                <!-- 卡片1：简介 -->
+                <div class="card">
+                    <a href="web/about.html">
+                        <img src="image/pic1.jpg" alt="简介">
+                        <h3>关于我 (About Me)</h3>
+                    </a>
+                </div>
+                <!-- 卡片2：爱好 -->
+                <div class="card">
+                    <a href="web/hobby.html">
+                        <img src="image/pic2.jpg" alt="爱好">
+                        <h3>我的爱好 (My Hobbies)</h3>
+                    </a>
+                </div>
+                <!-- 卡片3：相册 -->
+                <div class="card">
+                    <a href="web/photos.html">
+                        <img src="image/pic3.jpg" alt="相册">
+                        <h3>校园风光 (Campus Life)</h3>
+                    </a>
+                </div>
+                <!-- 卡片4：联系 -->
+                <div class="card">
+                    <a href="web/con.html">
+                        <img src="image/pic4.jpg" alt="联系">
+                        <h3>联系方式 (My Plan)</h3>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 5. 底部 -->
+    <footer>
+        <p>版权所有 &copy; 2025 HUST CS Qin Fangzhou. All Rights Reserved.</p>
+        <p>Designed for 新生实践课</p>
+    </footer>
+
+</body>
+</html>
